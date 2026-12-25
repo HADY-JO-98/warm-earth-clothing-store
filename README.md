@@ -27,6 +27,16 @@ This repository organizes and archives the exported UI designs and design-system
 
 ---
 
+## Planned Technology Stack
+
+Development has **not started yet**. When implementation begins, the storefront will be built with:
+
+- **Markup:** HTML5 (semantic structure; starter file preserved at `index.html`)
+- **Styling:** CSS3 (custom properties for Light/Dark themes and responsive layouts; starter file preserved at `style/style.css`)
+- **Interactivity:** Vanilla JavaScript (no frontend frameworks or build tooling; starter file preserved at `script/script.js`)
+
+---
+
 ## Brand Identity (Actual Stitch Export: MONO)
 
 - **Brand Personality:** Bold, editorial, direct, fast-moving modern streetwear storefront (inspired by Bershka and Pull&Bear).
@@ -164,6 +174,7 @@ See [`PROJECT_STRUCTURE.md`](PROJECT_STRUCTURE.md) for detailed organization rul
 - [x] All 58 exported files organized and SHA-256 verified against the original archive.
 - [x] Repository documentation created (`README.md`, `PROJECT_STRUCTURE.md`, `documentation/*.md`).
 - [x] Security scan completed — 0 secrets or API keys detected in exported files.
+- [x] Planned technology stack confirmed: HTML5, CSS3, and Vanilla JavaScript.
 - [ ] Website implementation — **Not started** (to be built in a later stage).
 - [ ] Missing designs (`Login/Register`, `Invoice`, `Admin Dashboard`, plus Tablet/Mobile Dark Mode) — **Pending design creation in Stitch**.
 - [ ] Standalone local asset extraction/collection (images, icons, logos, local font files) — **Not yet available**.
