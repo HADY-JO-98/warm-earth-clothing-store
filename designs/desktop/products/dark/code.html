@@ -1,0 +1,393 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All (Dark Mode) — MONO</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FFFFFF',
+        'on-primary': '#000000',
+        'secondary': '#A3A3A3',
+        'on-secondary': '#000000',
+        'surface': '#0A0A0A',
+        'on-surface': '#FFFFFF',
+        'surface-container': '#141414',
+        'on-surface-container': '#FFFFFF',
+        'surface-container-high': '#1E1E1E',
+        'on-surface-variant': '#A3A3A3',
+        'outline': '#262626',
+        'outline-strong': '#FFFFFF',
+        'inverse-surface': '#FFFFFF',
+        'on-inverse-surface': '#000000',
+        'error': '#F87171',
+        'on-error': '#000000',
+        'success': '#4ADE80',
+        'on-success': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'DEFAULT': '0px',
+        'sm': '0px',
+        'md': '0px',
+        'lg': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Sofia Sans Extra Condensed"', 'sans-serif'],
+        'headline': ['"Sofia Sans Extra Condensed"', 'sans-serif'],
+        'title': ['"Alatsi"', 'sans-serif'],
+        'body': ['"Alatsi"', 'sans-serif'],
+        'label': ['"Alatsi"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '72px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-xl-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg': ['52px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '30px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.75px', fontWeight: '400' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'image-zoom': '300ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-zoom': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Promotional Announcement Bar -->
+  <div class="bg-surface-container text-on-surface px-gutter-md py-2 text-center border-b border-outline">
+    <p class="font-label text-label-sm uppercase tracking-widest">
+      NEW DROP 04 — FREE EXPRESS SHIPPING OVER $100 · USE CODE <span class="font-mono">MONO15</span>
+    </p>
+  </div>
+
+  <!-- Shared Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline">
+    <div class="max-w-[1440px] mx-auto px-gutter-md lg:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-lg">
+        <button type="button" aria-label="Open navigation menu" onclick="document.getElementById(&#39;mobile-nav&#39;).classList.toggle(&#39;hidden&#39;)" class="inline-flex items-center justify-center w-10 h-10 bg-surface text-on-surface border border-outline hover:border-outline-strong lg:hidden">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../shop-dark/ShopAllDark.html" class="font-label text-label-lg uppercase tracking-wider text-on-surface hover:text-on-surface-variant">NEW IN</a>
+          <a href="../shop-dark/ShopAllDark.html" class="font-label text-label-lg uppercase tracking-wider text-on-surface underline underline-offset-4">SHOP ALL</a>
+          <a href="../shop-dark/ShopAllDark.html?cat=women" class="font-label text-label-lg uppercase tracking-wider text-on-surface hover:text-on-surface-variant">WOMEN</a>
+          <a href="../shop-dark/ShopAllDark.html?cat=men" class="font-label text-label-lg uppercase tracking-wider text-on-surface hover:text-on-surface-variant">MEN</a>
+        </nav>
+      </div>
+      <a href="../home-dark/HomeDark.html" class="font-headline text-headline-lg uppercase tracking-tight text-on-surface leading-none">MONO</a>
+      <div class="flex items-center gap-gutter-xs sm:gap-gutter-sm">
+        <a href="../shop-dark/ShopAllDark.html" aria-label="Search products" class="inline-flex items-center justify-center w-10 h-10 bg-surface text-on-surface hover:bg-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">search</span>
+        </a>
+        <a href="../checkout-dark/CheckoutDark.html" aria-label="Account" class="hidden sm:inline-flex items-center justify-center w-10 h-10 bg-surface text-on-surface hover:bg-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+        </a>
+        <a href="../wishlist-dark/WishlistDark.html" aria-label="Wishlist" class="relative inline-flex items-center justify-center w-10 h-10 bg-surface text-on-surface hover:bg-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span>
+          <span id="header-wish-count" class="absolute top-1 right-1 inline-flex items-center justify-center min-w-[16px] h-4 px-1 bg-primary text-on-primary rounded-full font-label text-label-sm tabular-nums">3</span>
+        </a>
+        <a href="../cart-dark/ShoppingBagDark.html" aria-label="Shopping Bag" class="relative inline-flex items-center justify-center w-10 h-10 bg-surface text-on-surface hover:bg-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+          <span id="header-bag-count" class="absolute top-1 right-1 inline-flex items-center justify-center min-w-[16px] h-4 px-1 bg-primary text-on-primary rounded-full font-label text-label-sm tabular-nums">2</span>
+        </a>
+      </div>
+    </div>
+    <div id="mobile-nav" class="hidden lg:hidden border-t border-outline bg-surface px-gutter-md py-gutter-md">
+      <nav class="flex flex-col gap-gutter-sm">
+        <a href="../shop-dark/ShopAllDark.html" class="font-label text-label-lg uppercase py-1 text-on-surface">NEW IN</a>
+        <a href="../shop-dark/ShopAllDark.html" class="font-label text-label-lg uppercase py-1 text-on-surface">SHOP ALL</a>
+        <a href="../shop-dark/ShopAllDark.html?cat=women" class="font-label text-label-lg uppercase py-1 text-on-surface">WOMEN</a>
+        <a href="../shop-dark/ShopAllDark.html?cat=men" class="font-label text-label-lg uppercase py-1 text-on-surface">MEN</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1440px] w-full mx-auto px-gutter-md lg:px-page-margin py-gutter-xl">
+    <!-- Page Header & Search / Sort Bar -->
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md border-b border-outline-strong pb-gutter-lg mb-gutter-lg">
+      <div>
+        <span class="font-label text-label-sm uppercase text-on-surface-variant tracking-widest">CATALOG · 12 ITEMS</span>
+        <h1 data-design-text-token="display-xl" class="font-display text-display-xl-mobile lg:text-display-xl uppercase text-on-surface leading-none mt-gutter-xs">SHOP ALL</h1>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm">
+        <!-- Search Input -->
+        <div class="relative flex items-center sm:w-64">
+          <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3 pointer-events-none">search</span>
+          <input id="shop-search" type="search" placeholder="SEARCH GARMENTS..." oninput="filterProducts()" class="w-full bg-surface-container text-on-surface border border-outline focus:border-outline-strong pl-10 pr-gutter-md py-2.5 text-body-md placeholder:text-on-surface-variant focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        </div>
+
+        <!-- Sort Dropdown -->
+        <select id="shop-sort" aria-label="Sort products" onchange="filterProducts()" class="bg-surface text-on-surface border border-outline-strong px-gutter-md py-2.5 font-label text-label-lg uppercase focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <option value="popular">SORT: POPULARITY</option>
+          <option value="newest">SORT: NEWEST</option>
+          <option value="price-asc">PRICE: LOW TO HIGH</option>
+          <option value="price-desc">PRICE: HIGH TO LOW</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+      <!-- Filter Sidebar -->
+      <aside class="lg:col-span-3 flex flex-col gap-gutter-lg border-b lg:border-b-0 lg:border-r border-outline pb-gutter-lg lg:pr-gutter-lg">
+        <!-- Main Category Filter (ONLY WOMEN & MEN) -->
+        <div>
+          <h2 class="font-label text-label-lg uppercase tracking-wider mb-gutter-sm">CATEGORY</h2>
+          <div class="flex flex-wrap lg:flex-col gap-gutter-xs">
+            <button type="button" data-cat="all" onclick="setCategory(&#39;all&#39;, this)" class="cat-btn text-left font-body text-body-md px-gutter-sm py-1.5 bg-primary text-on-primary uppercase">All Products</button>
+            <button type="button" data-cat="women" onclick="setCategory(&#39;women&#39;, this)" class="cat-btn text-left font-body text-body-md px-gutter-sm py-1.5 bg-surface text-on-surface hover:bg-surface-container uppercase">Women</button>
+            <button type="button" data-cat="men" onclick="setCategory(&#39;men&#39;, this)" class="cat-btn text-left font-body text-body-md px-gutter-sm py-1.5 bg-surface text-on-surface hover:bg-surface-container uppercase">Men</button>
+          </div>
+        </div>
+
+        <!-- Subcategory Filter -->
+        <div class="border-t border-outline pt-gutter-md">
+          <h2 class="font-label text-label-lg uppercase tracking-wider mb-gutter-sm">GARMENT TYPE</h2>
+          <div class="flex flex-wrap lg:flex-col gap-gutter-xs">
+            <button type="button" data-sub="all" onclick="setSubcategory(&#39;all&#39;, this)" class="sub-btn text-left font-body text-body-md px-gutter-sm py-1.5 bg-primary text-on-primary uppercase">All Types</button>
+            <button type="button" data-sub="Oversized hoodies" onclick="setSubcategory(&#39;Oversized hoodies&#39;, this)" class="sub-btn text-left font-body text-body-md px-gutter-sm py-1.5 bg-surface text-on-surface hover:bg-surface-container uppercase">Oversized hoodies</button>
+            <button type="button" data-sub="Basic hoodies" onclick="setSubcategory(&#39;Basic hoodies&#39;, this)" class="sub-btn text-left font-body text-body-md px-gutter-sm py-1.5 bg-surface text-on-surface hover:bg-surface-container uppercase">Basic hoodies</button>
+            <button type="button" data-sub="Sweatshirts" onclick="setSubcategory(&#39;Sweatshirts&#39;, this)" class="sub-btn text-left font-body text-body-md px-gutter-sm py-1.5 bg-surface text-on-surface hover:bg-surface-container uppercase">Sweatshirts</button>
+            <button type="button" data-sub="Casual tops" onclick="setSubcategory(&#39;Casual tops&#39;, this)" class="sub-btn text-left font-body text-body-md px-gutter-sm py-1.5 bg-surface text-on-surface hover:bg-surface-container uppercase">Casual tops</button>
+          </div>
+        </div>
+
+        <!-- Price Range -->
+        <div class="border-t border-outline pt-gutter-md">
+          <div class="flex items-center justify-between mb-gutter-xs">
+            <h2 class="font-label text-label-lg uppercase tracking-wider">MAX PRICE</h2>
+            <span id="price-val" class="font-mono text-mono-md tabular-nums">$150</span>
+          </div>
+          <input id="shop-price" type="range" min="30" max="150" value="150" oninput="document.getElementById(&#39;price-val&#39;).textContent=&#39;$&#39;+this.value; filterProducts()" class="w-full accent-primary">
+        </div>
+
+        <!-- Size -->
+        <div class="border-t border-outline pt-gutter-md">
+          <h2 class="font-label text-label-lg uppercase tracking-wider mb-gutter-sm">SIZE</h2>
+          <div class="grid grid-cols-5 gap-gutter-xs">
+            <button type="button" onclick="toggleChip(this)" class="border border-outline-strong bg-primary text-on-primary py-2 font-label text-label-sm uppercase">ALL</button>
+            <button type="button" onclick="toggleChip(this)" class="border border-outline bg-surface text-on-surface hover:border-outline-strong py-2 font-label text-label-sm uppercase">S</button>
+            <button type="button" onclick="toggleChip(this)" class="border border-outline bg-surface text-on-surface hover:border-outline-strong py-2 font-label text-label-sm uppercase">M</button>
+            <button type="button" onclick="toggleChip(this)" class="border border-outline bg-surface text-on-surface hover:border-outline-strong py-2 font-label text-label-sm uppercase">L</button>
+            <button type="button" onclick="toggleChip(this)" class="border border-outline bg-surface text-on-surface hover:border-outline-strong py-2 font-label text-label-sm uppercase">XL</button>
+          </div>
+        </div>
+
+        <!-- Color Swatches -->
+        <div class="border-t border-outline pt-gutter-md">
+          <h2 class="font-label text-label-lg uppercase tracking-wider mb-gutter-sm">COLOR</h2>
+          <div class="flex flex-wrap gap-gutter-sm">
+            <button type="button" aria-label="Olive Green" title="Olive Green" class="w-7 h-7 rounded-full border border-outline-strong" style="background-color:#4B5320"></button>
+            <button type="button" aria-label="Jam Red" title="Jam Red" class="w-7 h-7 rounded-full border border-outline" style="background-color:#7A232D"></button>
+            <button type="button" aria-label="Ocean Blue" title="Ocean Blue" class="w-7 h-7 rounded-full border border-outline" style="background-color:#234B6E"></button>
+            <button type="button" aria-label="Clay" title="Clay" class="w-7 h-7 rounded-full border border-outline" style="background-color:#C27864"></button>
+            <button type="button" aria-label="Violet" title="Violet" class="w-7 h-7 rounded-full border border-outline" style="background-color:#5E4B78"></button>
+            <button type="button" aria-label="Forest Green" title="Forest Green" class="w-7 h-7 rounded-full border border-outline" style="background-color:#2E5942"></button>
+            <button type="button" aria-label="Slate Gray" title="Slate Gray" class="w-7 h-7 rounded-full border border-outline" style="background-color:#6B7280"></button>
+            <button type="button" aria-label="Optic White" title="Optic White" class="w-7 h-7 rounded-full border border-outline" style="background-color:#FFFFFF"></button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Product Grid -->
+      <div class="lg:col-span-9 flex flex-col gap-gutter-xl">
+        <div id="product-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-gutter-md lg:gap-gutter-lg items-stretch">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Pagination / View All -->
+        <div class="border-t border-outline pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+          <span id="showing-count" class="font-label text-label-sm uppercase text-on-surface-variant">SHOWING 1–12 OF 12 PRODUCTS</span>
+          <div class="flex items-center gap-gutter-xs">
+            <button type="button" class="w-10 h-10 bg-primary text-on-primary font-mono text-mono-md">1</button>
+            <button type="button" onclick="setCategory(&#39;all&#39;, document.querySelector(&#39;[data-cat=all]&#39;)); setSubcategory(&#39;all&#39;, document.querySelector(&#39;[data-sub=all]&#39;));" class="px-gutter-md h-10 bg-surface text-on-surface border border-outline-strong hover:bg-primary hover:text-on-primary font-label text-label-lg uppercase">VIEW ALL</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-surface-container text-on-surface border-t border-outline mt-auto">
+    <div class="max-w-[1440px] mx-auto px-gutter-md lg:px-page-margin py-gutter-xl grid grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+      <div>
+        <span class="font-headline text-headline-lg uppercase tracking-tight block mb-gutter-md">MONO</span>
+        <p class="font-body text-body-md text-on-surface-variant">Modern streetwear essentials designed for daily movement.</p>
+      </div>
+      <div>
+        <h3 class="font-label text-label-lg uppercase tracking-wider mb-gutter-md">SHOP</h3>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-on-surface-variant">
+          <li><a href="../shop-dark/ShopAllDark.html">New Arrivals</a></li>
+          <li><a href="../shop-dark/ShopAllDark.html?cat=women">Women</a></li>
+          <li><a href="../shop-dark/ShopAllDark.html?cat=men">Men</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-label text-label-lg uppercase tracking-wider mb-gutter-md">CLIENT CARE</h3>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-on-surface-variant">
+          <li><a href="../cart-dark/ShoppingBagDark.html">Shopping Bag</a></li>
+          <li><a href="../wishlist-dark/WishlistDark.html">Wishlist</a></li>
+          <li><a href="../checkout-dark/CheckoutDark.html">Checkout</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-label text-label-lg uppercase tracking-wider mb-gutter-md">SOCIAL</h3>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-on-surface-variant">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">TikTok</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script data-stitch-original-script="9335f933ef74e542===../../images/ms_hoodie_jam.jpg|||5210cc2be1a9a2a5===../../images/ms_hoodie_violet.jpg|||657c0c5231d57acc===../../images/ms_hoodie_clay.jpg|||b238d90905bc17ec===../../images/ms_hoodie_green.png|||f88804ec0b48a54d===../../images/ms_women_crewneck.jpg|||c0e2f5b0cf943ed6===../../images/ms_women_tee.jpg|||b4f9566a9f87ff4c===../../images/ms_hoodie_olive.jpg|||ef5ad0baadd0f933===../../images/ms_hoodie_ocean.jpg|||f3cc6bbfd2fdc8e0===../../images/prod_olive_hoodie.jpg|||657c0c5231d57acc===../../images/ms_hoodie_clay.jpg|||90cc182aae11625b===../../images/ms_men_crewneck.jpg|||40b22abe14ea8498===../../images/ms_men_tee.jpg">
+    const PRODUCTS = [
+      { id: 1, name: 'Soft Cotton Hoodie — Jam', category: 'women', sub: 'Oversized hoodies', price: 90.00, orig: null, discount: null, color: 'Jam Red', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBlS5yWTO_FTAzX5AN695PxrYoj1uJ9VsSyEA6V52mAIyAOzxvVvWcPZMvBmd9uZhO7jSx1F83lo8GiJmCmBuCqWOYGFlsUtJ3dKZEBwz_bBdWEPKePtEeE3IpuRi54ToBOAY1gnCuhOac9lwDfIAwERd49IPa3I_IT08NRg9Z7a2IwEcgnZQnN92ntH765-VAmUMbmign7LIi09pyrWZq_rdrEKiYKdZWR6Qg7abmLulZsWO01StXu', pop: 98 },
+      { id: 2, name: 'Soft Cotton Hoodie — Violet', category: 'women', sub: 'Oversized hoodies', price: 90.00, orig: null, discount: null, color: 'Violet', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDleq_waELwViuOHB8N2rUrc2FTweWDhJy5IGi5xR-8ROdarxYGNwhY0nET4F5ovYlnhuydOANuIFPUCCA9p1Hj5KiNmdD4-rY0pZxYCu-ssGURqOC9rhG4qLJGtqjaFhXiPe1YFeAL_-dz57Y5naRPcszl6iOgwJWN0r-mKhspnX4x2RorG9i87auUotYXfOEcPy3OMefPRyyGJtv9fP1-nZ25du4ZKiUz1I5muG9ty_MtXRLTtoY_67sX', pop: 95 },
+      { id: 3, name: 'Soft Cotton Hoodie — Clay', category: 'women', sub: 'Basic hoodies', price: 90.00, orig: null, discount: null, color: 'Clay', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDwx6u1c2-81poInB5cpqb-Eu1C25exGpMrHKIkSVmNgsAjPRQAlFZThxWLBAksdRh7Kt9IzGF0fV60kcMQkSAlvqj9CIdS9XsyTvjtfhzVhVGBpGn0qhrsAaECz3do0saiqxBZPyAaEIRxyb5xhvlISa58YXjqfQLB1IPMPi6GWYpTi0ohQm5Kz0VBBOOUZpLUSyJOQEiwh6pj2dE6IIYrsqH1bEx2XCc1-W1an3wyGBCytrNPJBVSdw', pop: 91 },
+      { id: 4, name: 'Soft Cotton Hoodie — Green', category: 'women', sub: 'Basic hoodies', price: 90.00, orig: null, discount: null, color: 'Forest Green', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAyAA_zvAL-HA3setokfF2WtB58RBW2M1laRaHLiqwJhXY7WIk41h5kBPwLN0vdMO_Y4jnDS4J4yZ3f1A5qj0b_IRDVXDi1RmhX860dtjmNcyK58-dSE9Y7XtEU0PMLd5Hcwo5Bxlbb4t2_ad1JuiE-bCqm7XVAFWWYWPsChMs-YKG2rzOWr7zSQf5vllp-psQnlkGVR-kx6c2-fmkgPehkZgyTCx_oMpP2yjpkfJArJF4O_9POQk91JBQ', pop: 89 },
+      { id: 5, name: "Women's Crewneck", category: 'women', sub: 'Sweatshirts', price: 120.00, orig: null, discount: null, color: 'Charcoal Gray', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCHmlJRg2oLTxR84pJRFUl1wmvkNLlFlFyCDmv-9fAsxi8pdZ40V-w72Xj7ldIysD8LM7bYB-9mzr21jw35m5hmm6SYSGGcZNLHezcwni7maRiGV1pTpJR-0ePc32EQol2IfTilklFgqOOOIOClKgCjgCYy33s41vPAy2CoW4T6lAKL_xAczNw9Yus-RPpNTZ0ZFHUOb3m_dF8XXrHWsZujI2T5pis1-AySxXVtniSyzAk-M0lOAIh42JXp9A', pop: 93 },
+      { id: 6, name: "Women's T-shirt", category: 'women', sub: 'Casual tops', price: 40.00, orig: null, discount: null, color: 'Optic White', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCC3KHnxSbg2O3Ai_LnyPCFDwku7qQzRfR_uZaB30mjOYwMCE-gK-C_WEX-_MFokQRqdJ71da--Bkzy8DplaIU0_0o4ByXWvgqyzQUROzidzAiXS0_6P-AEZBQCPH0139qQkxJ_7SWF3yV2xlXgzUFEtbzUTDTrxGcmATs-40IYJSKCXVdzHe4XF35YMZX1ifQXoaEUHTLaX705K4lvEQQclYCRwaVPARpIDgITrrkzZREHdZgH', pop: 87 },
+      { id: 7, name: 'Heavyweight Hoodie — Olive', category: 'men', sub: 'Oversized hoodies', price: 90.00, orig: null, discount: null, color: 'Olive Green', img: 'https://lh3.googleusercontent.com/aida/ALJJyrC1jjKTIuY5FK1tSRal2YAW0CrO7HV_J1-4Zy79bqggAuTUHnTMrzc2fGlZzyhL3oixqmFy_57Weg6CTYq5-G4Xne9aU8bGx7nzC6Vd1cvExeN1z-YdqbYxfyctKY2N6VKq1GBYNl9zYBia5j5IOBm7NCiiSbbsTPLhzMGTNvhIejU2iofPsD2vJQkTM_pCwaGi4AV6t-zgkKfNz8pcZ3SiEhObnxNMJ8J9AddfEZDjHSktc9RKaS_751U', pop: 99 },
+      { id: 8, name: 'Soft Cotton Hoodie — Ocean', category: 'men', sub: 'Oversized hoodies', price: 90.00, orig: null, discount: null, color: 'Ocean Blue', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCop_klFXQAPclP_9nIi7IcBiI_klMI0CtUqE0N6IFHThY65KetOfLD2LFSa4BlYgFiK_ylpZAWPEhP6YKsE3KjfurMKJHpuCKBwd6mN_T-618Wx_SqH_1GhQa6QQCrpL1qeLiHi67OqA4Ocr4MEmde6Nwgk18o-pvbXuj7lmyl6QxXbs03UQ80-RpoKUCCNXo34-tEg_QZhDQlRvN6zshnimvd6yDQq6We31N8w1uCMulbAPN4LF2zHA', pop: 96 },
+      { id: 9, name: 'Washed Boxy Hoodie', category: 'men', sub: 'Basic hoodies', price: 69.90, orig: 90.00, discount: '-22%', color: 'Olive Green', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAPpuVa1O_Xupyh5tdx7dOV425khYlP8B4jOLh4Ao9GN0Poc7uXZMk3ZsmTIFqoiEFdF_U2ZybNjCX_hAvRaw6SqlMfiJ0CG2nR6mfLziekSUfm38sdVOR2nP88ux_knjOhCDONAJ7DFNuXh4fXPn8sDxQiusakeD0b8xzYK7GQsZeGXyVMLfIpHEEk726mVoycjn8yloWjSRWwL_5S0_0tOcEHc4ymNqQY_D268_1RxnCs-8ikVpQH-dngcQ', pop: 94 },
+      { id: 10, name: 'Soft Cotton Hoodie — Clay', category: 'men', sub: 'Basic hoodies', price: 90.00, orig: null, discount: null, color: 'Clay', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDwx6u1c2-81poInB5cpqb-Eu1C25exGpMrHKIkSVmNgsAjPRQAlFZThxWLBAksdRh7Kt9IzGF0fV60kcMQkSAlvqj9CIdS9XsyTvjtfhzVhVGBpGn0qhrsAaECz3do0saiqxBZPyAaEIRxyb5xhvlISa58YXjqfQLB1IPMPi6GWYpTi0ohQm5Kz0VBBOOUZpLUSyJOQEiwh6pj2dE6IIYrsqH1bEx2XCc1-W1an3wyGBCytrNPJBVSdw', pop: 88 },
+      { id: 11, name: "Men's Crewneck", category: 'men', sub: 'Sweatshirts', price: 120.00, orig: null, discount: null, color: 'Slate Gray', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDRp-UhCUBhwAyNTqYINFudlhKAVtj_Sw7M1t4gz-27M1_rDt_D-LAUP9En0miEYXRYTDZey9XZIY_JKZyl4Ksgk0id8djzY67G4I8MH0ClWSpP80xBJT4k85lj35ySsjPb6ShGYGvpN2hGkt4FpMLghV8QL0pfqfTIQMzP_UFyQ7wFHDJclhQeVt643R8liKo87J2I3kdFOdCcsMhL0PXalMGsCrNRsDmwhJdx_7vkoj1m0ut6cr6UCeA', pop: 92 },
+      { id: 12, name: "Men's T-shirt", category: 'men', sub: 'Casual tops', price: 40.00, orig: null, discount: null, color: 'Off White', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBnV6KxVFTuIzhJW3Nny4gwPMKDXwkBjWlra3bKhK_VSRzNMRtX_7Jg40ruaESsNF36DFGn-AiTyV4YovV0aQMsRkFnvaO2R5kV4V9Zq_LmD5SiNLariYogA-iSBwm9qz6fj6Csnuj1txzvCcPvd8x0XpToT3N1QCaRoPGGXSMn8Y-ghOxIzYG2zc3gswTinyFJ8TXT9eFpTt3C78Ol4pXpdhjTOu6Pl5f-lVY3gTuJ9RBaaGc', pop: 86 }
+    ];
+    let activeCat = 'all';
+    let activeSub = 'all';
+
+    function setCategory(cat, btn) {
+      activeCat = cat;
+      document.querySelectorAll('.cat-btn').forEach(b => {
+        b.classList.remove('bg-primary', 'text-on-primary');
+        b.classList.add('bg-surface', 'text-on-surface');
+      });
+      if (btn) {
+        btn.classList.remove('bg-surface', 'text-on-surface');
+        btn.classList.add('bg-primary', 'text-on-primary');
+      }
+      filterProducts();
+    }
+
+    function setSubcategory(sub, btn) {
+      activeSub = sub;
+      document.querySelectorAll('.sub-btn').forEach(b => {
+        b.classList.remove('bg-primary', 'text-on-primary');
+        b.classList.add('bg-surface', 'text-on-surface');
+      });
+      if (btn) {
+        btn.classList.remove('bg-surface', 'text-on-surface');
+        btn.classList.add('bg-primary', 'text-on-primary');
+      }
+      filterProducts();
+    }
+
+    function toggleChip(btn) {
+      btn.classList.toggle('bg-primary');
+      btn.classList.toggle('text-on-primary');
+      btn.classList.toggle('bg-surface');
+      btn.classList.toggle('text-on-surface');
+    }
+
+    function filterProducts() {
+      const q = document.getElementById('shop-search').value.trim().toLowerCase();
+      const maxP = parseFloat(document.getElementById('shop-price').value);
+      const sort = document.getElementById('shop-sort').value;
+
+      let list = PRODUCTS.filter(p =>
+        (activeCat === 'all' || p.category === activeCat) &&
+        (activeSub === 'all' || p.sub === activeSub) &&
+        p.price <= maxP &&
+        (p.name.toLowerCase().includes(q) || p.color.toLowerCase().includes(q) || p.sub.toLowerCase().includes(q))
+      );
+
+      if (sort === 'price-asc') list.sort((a, b) => a.price - b.price);
+      else if (sort === 'price-desc') list.sort((a, b) => b.price - a.price);
+      else if (sort === 'newest') list.sort((a, b) => b.id - a.id);
+      else list.sort((a, b) => b.pop - a.pop);
+
+      const grid = document.getElementById('product-grid');
+      grid.innerHTML = list.map(p => `
+        <article class="group flex flex-col gap-gutter-sm h-full">
+          <a href="../product-details-dark/ProductDetailsDark.html" class="relative block bg-surface-container aspect-[3/4] overflow-hidden">
+            <img src="${p.img}" alt="${p.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-zoom ease-image-zoom">
+            ${p.discount ? `<span class="absolute top-2 left-2 bg-primary text-on-primary px-2 py-1 font-mono text-label-sm tabular-nums">${p.discount}</span>` : ''}
+          </a>
+          <div class="flex items-start justify-between gap-gutter-sm pt-gutter-xs">
+            <a href="../product-details-dark/ProductDetailsDark.html" class="font-body text-body-md text-on-surface uppercase hover:underline">${p.name}</a>
+            <div class="flex flex-col items-end shrink-0">
+              <span class="font-mono text-mono-md text-on-surface tabular-nums">$${p.price.toFixed(2)}</span>
+              ${p.orig ? `<span class="font-mono text-label-sm text-on-surface-variant line-through tabular-nums">$${p.orig.toFixed(2)}</span>` : ''}
+            </div>
+          </div>
+          <p class="font-label text-label-sm text-on-surface-variant uppercase">${p.category.toUpperCase()} · ${p.sub}</p>
+        </article>
+      `).join('');
+      document.getElementById('showing-count').textContent = `SHOWING ${list.length} OF ${PRODUCTS.length} PRODUCTS`;
+    }
+
+    const params = new URLSearchParams(window.location.search);
+    const urlCat = params.get('cat');
+    const urlSub = params.get('sub');
+    if (urlCat && (urlCat === 'women' || urlCat === 'men')) {
+      setCategory(urlCat, document.querySelector(`[data-cat="${urlCat}"]`));
+    }
+    if (urlSub) {
+      const subBtn = document.querySelector(`[data-sub="${urlSub}"]`);
+      if (subBtn) setSubcategory(urlSub, subBtn);
+    }
+    filterProducts();
+  </script>
+
+
+</body></html>

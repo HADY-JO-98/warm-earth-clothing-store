@@ -1,0 +1,259 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wishlist (Dark Mode) — MONO</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FFFFFF',
+        'on-primary': '#000000',
+        'secondary': '#A3A3A3',
+        'on-secondary': '#000000',
+        'surface': '#0A0A0A',
+        'on-surface': '#FFFFFF',
+        'surface-container': '#141414',
+        'on-surface-container': '#FFFFFF',
+        'surface-container-high': '#1E1E1E',
+        'on-surface-variant': '#A3A3A3',
+        'outline': '#262626',
+        'outline-strong': '#FFFFFF',
+        'inverse-surface': '#FFFFFF',
+        'on-inverse-surface': '#000000',
+        'error': '#F87171',
+        'on-error': '#000000',
+        'success': '#4ADE80',
+        'on-success': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'DEFAULT': '0px',
+        'sm': '0px',
+        'md': '0px',
+        'lg': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Sofia Sans Extra Condensed"', 'sans-serif'],
+        'headline': ['"Sofia Sans Extra Condensed"', 'sans-serif'],
+        'title': ['"Alatsi"', 'sans-serif'],
+        'body': ['"Alatsi"', 'sans-serif'],
+        'label': ['"Alatsi"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '72px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-xl-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg': ['52px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '30px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.75px', fontWeight: '400' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'image-zoom': '300ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-zoom': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alatsi&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Promotional Announcement Bar -->
+  <div class="bg-surface-container text-on-surface px-gutter-md py-2 text-center border-b border-outline">
+    <p class="font-label text-label-sm uppercase tracking-widest">
+      NEW DROP 04 — FREE EXPRESS SHIPPING OVER $100 · USE CODE <span class="font-mono">MONO15</span>
+    </p>
+  </div>
+
+  <!-- Shared Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline">
+    <div class="max-w-[1440px] mx-auto px-gutter-md lg:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-lg">
+        <button type="button" aria-label="Open navigation menu" onclick="document.getElementById(&#39;mobile-nav&#39;).classList.toggle(&#39;hidden&#39;)" class="inline-flex items-center justify-center w-10 h-10 bg-surface text-on-surface border border-outline lg:hidden">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../shop-dark/ShopAllDark.html" class="font-label text-label-lg uppercase tracking-wider text-on-surface">NEW IN</a>
+          <a href="../shop-dark/ShopAllDark.html" class="font-label text-label-lg uppercase tracking-wider text-on-surface">SHOP ALL</a>
+          <a href="../shop-dark/ShopAllDark.html?cat=women" class="font-label text-label-lg uppercase tracking-wider text-on-surface">WOMEN</a>
+          <a href="../shop-dark/ShopAllDark.html?cat=men" class="font-label text-label-lg uppercase tracking-wider text-on-surface">MEN</a>
+        </nav>
+      </div>
+      <a href="../home-dark/HomeDark.html" class="font-headline text-headline-lg uppercase tracking-tight text-on-surface leading-none">MONO</a>
+      <div class="flex items-center gap-gutter-xs sm:gap-gutter-sm">
+        <a href="../shop-dark/ShopAllDark.html" aria-label="Search products" class="inline-flex items-center justify-center w-10 h-10 bg-surface text-on-surface hover:bg-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">search</span>
+        </a>
+        <a href="../checkout-dark/CheckoutDark.html" aria-label="Account" class="hidden sm:inline-flex items-center justify-center w-10 h-10 bg-surface text-on-surface hover:bg-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+        </a>
+        <a href="../wishlist-dark/WishlistDark.html" aria-label="Wishlist" class="relative inline-flex items-center justify-center w-10 h-10 bg-surface text-on-surface hover:bg-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span>
+          <span id="header-wish-count" class="absolute top-1 right-1 inline-flex items-center justify-center min-w-[16px] h-4 px-1 bg-primary text-on-primary rounded-full font-label text-label-sm tabular-nums">3</span>
+        </a>
+        <a href="../cart-dark/ShoppingBagDark.html" aria-label="Shopping Bag" class="relative inline-flex items-center justify-center w-10 h-10 bg-surface text-on-surface hover:bg-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+          <span id="header-bag-count" class="absolute top-1 right-1 inline-flex items-center justify-center min-w-[16px] h-4 px-1 bg-primary text-on-primary rounded-full font-label text-label-sm tabular-nums">2</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1440px] w-full mx-auto px-gutter-md lg:px-page-margin py-gutter-xl">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md border-b border-outline-strong pb-gutter-lg mb-gutter-xl">
+      <div>
+        <span class="font-label text-label-sm uppercase text-on-surface-variant tracking-widest">SAVED PIECES</span>
+        <h1 class="font-display text-display-xl-mobile lg:text-display-xl uppercase text-on-surface leading-none mt-gutter-xs">WISHLIST</h1>
+      </div>
+      <button type="button" onclick="toggleEmptyWish()" class="font-label text-label-sm uppercase underline text-on-surface-variant hover:text-on-surface self-start sm:self-end">
+        TOGGLE EMPTY WISHLIST STATE
+      </button>
+    </div>
+
+    <!-- Saved Products Grid -->
+    <div id="wish-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+      <!-- Rendered by JS -->
+    </div>
+
+    <!-- Empty Wishlist State -->
+    <div id="wish-empty" class="hidden bg-surface-container p-gutter-xl text-center flex flex-col items-center gap-gutter-md py-section">
+      <span class="material-symbols-outlined text-[48px] text-on-surface-variant" aria-hidden="true">favorite</span>
+      <h2 class="font-headline text-headline-lg uppercase">YOUR WISHLIST IS EMPTY</h2>
+      <p class="font-body text-body-md text-on-surface-variant max-w-md">
+        Save your favorite streetwear pieces here to keep track of drops and restocks.
+      </p>
+      <a href="../shop-dark/ShopAllDark.html" class="bg-primary text-on-primary px-gutter-xl py-3.5 font-label text-label-lg uppercase tracking-wider hover:bg-secondary">
+        EXPLORE COLLECTION
+      </a>
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-surface-container text-on-surface border-t border-outline mt-auto">
+    <div class="max-w-[1440px] mx-auto px-gutter-md lg:px-page-margin py-gutter-xl grid grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+      <div>
+        <span class="font-headline text-headline-lg uppercase tracking-tight block mb-gutter-md">MONO</span>
+        <p class="font-body text-body-md text-on-surface-variant">Modern streetwear essentials designed for daily movement.</p>
+      </div>
+      <div>
+        <h3 class="font-label text-label-lg uppercase tracking-wider mb-gutter-md">SHOP</h3>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-on-surface-variant">
+          <li><a href="../shop-dark/ShopAllDark.html">New Arrivals</a></li>
+          <li><a href="../shop-dark/ShopAllDark.html?cat=women">Women</a></li>
+          <li><a href="../shop-dark/ShopAllDark.html?cat=men">Men</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-label text-label-lg uppercase tracking-wider mb-gutter-md">CLIENT CARE</h3>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-on-surface-variant">
+          <li><a href="../cart-dark/ShoppingBagDark.html">Shopping Bag</a></li>
+          <li><a href="../wishlist-dark/WishlistDark.html">Wishlist</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-label text-label-lg uppercase tracking-wider mb-gutter-md">SOCIAL</h3>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-on-surface-variant">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script data-stitch-original-script="ef5ad0baadd0f933===../../images/ms_hoodie_ocean.jpg|||f88804ec0b48a54d===../../images/ms_women_crewneck.jpg|||40b22abe14ea8498===../../images/ms_men_tee.jpg">
+    let wishItems = [
+      { id: 1, name: 'Soft Cotton Hoodie — Ocean', color: 'Ocean Blue', price: 90.00, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCop_klFXQAPclP_9nIi7IcBiI_klMI0CtUqE0N6IFHThY65KetOfLD2LFSa4BlYgFiK_ylpZAWPEhP6YKsE3KjfurMKJHpuCKBwd6mN_T-618Wx_SqH_1GhQa6QQCrpL1qeLiHi67OqA4Ocr4MEmde6Nwgk18o-pvbXuj7lmyl6QxXbs03UQ80-RpoKUCCNXo34-tEg_QZhDQlRvN6zshnimvd6yDQq6We31N8w1uCMulbAPN4LF2zHA' },
+      { id: 2, name: "Women's Crewneck", color: 'Charcoal Gray', price: 120.00, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCHmlJRg2oLTxR84pJRFUl1wmvkNLlFlFyCDmv-9fAsxi8pdZ40V-w72Xj7ldIysD8LM7bYB-9mzr21jw35m5hmm6SYSGGcZNLHezcwni7maRiGV1pTpJR-0ePc32EQol2IfTilklFgqOOOIOClKgCjgCYy33s41vPAy2CoW4T6lAKL_xAczNw9Yus-RPpNTZ0ZFHUOb3m_dF8XXrHWsZujI2T5pis1-AySxXVtniSyzAk-M0lOAIh42JXp9A' },
+      { id: 3, name: "Men's T-shirt", color: 'Off White', price: 40.00, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBnV6KxVFTuIzhJW3Nny4gwPMKDXwkBjWlra3bKhK_VSRzNMRtX_7Jg40ruaESsNF36DFGn-AiTyV4YovV0aQMsRkFnvaO2R5kV4V9Zq_LmD5SiNLariYogA-iSBwm9qz6fj6Csnuj1txzvCcPvd8x0XpToT3N1QCaRoPGGXSMn8Y-ghOxIzYG2zc3gswTinyFJ8TXT9eFpTt3C78Ol4pXpdhjTOu6Pl5f-lVY3gTuJ9RBaaGc' }
+    ];
+    let forceEmptyWish = false;
+
+    function renderWish() {
+      const grid = document.getElementById('wish-grid');
+      const empty = document.getElementById('wish-empty');
+      if (forceEmptyWish || wishItems.length === 0) {
+        grid.classList.add('hidden');
+        empty.classList.remove('hidden');
+        document.getElementById('header-wish-count').textContent = '0';
+        return;
+      }
+      grid.classList.remove('hidden');
+      empty.classList.add('hidden');
+      document.getElementById('header-wish-count').textContent = wishItems.length;
+
+      grid.innerHTML = wishItems.map((item, idx) => `
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface border border-outline flex flex-col justify-between gap-gutter-sm h-full">
+          <a href="../product-details-dark/ProductDetailsDark.html" class="block bg-surface-container aspect-[3/4] overflow-hidden">
+            <img src="${item.img}" alt="${item.name}" class="w-full h-full object-cover hover:scale-105 transition-transform duration-image-zoom">
+          </a>
+          <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1 justify-between">
+            <div>
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <a href="../product-details-dark/ProductDetailsDark.html" class="font-body text-body-md uppercase hover:underline">${item.name}</a>
+                <span class="font-mono text-mono-md tabular-nums shrink-0">$${item.price.toFixed(2)}</span>
+              </div>
+              <p class="font-label text-label-sm text-on-surface-variant uppercase mt-gutter-xs">${item.color}</p>
+            </div>
+            <div class="flex flex-col gap-gutter-xs pt-gutter-sm">
+              <button type="button" onclick="moveToBag(${idx})" class="w-full bg-primary text-on-primary py-2.5 font-label text-label-lg uppercase hover:bg-secondary">ADD TO BAG</button>
+              <button type="button" onclick="removeWish(${idx})" class="w-full bg-surface text-on-surface border border-outline-strong py-2.5 font-label text-label-lg uppercase hover:bg-surface-container">REMOVE</button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+    function removeWish(idx) { wishItems.splice(idx, 1); renderWish(); }
+    function moveToBag(idx) {
+      wishItems.splice(idx, 1);
+      const bc = document.getElementById('header-bag-count');
+      bc.textContent = parseInt(bc.textContent || '0', 10) + 1;
+      renderWish();
+    }
+    function toggleEmptyWish() { forceEmptyWish = !forceEmptyWish; renderWish(); }
+    renderWish();
+  </script>
+
+
+</body></html>
