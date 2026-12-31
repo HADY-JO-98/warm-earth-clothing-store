@@ -1,12 +1,375 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link href="./style/style.css" rel="stylesheet">
-</head>
-<body>
-    <script src="./script/script.js"></script>
-</body>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>MONO-Checkout</title>
+        <link href="./style/style.css" rel="stylesheet">
+        <link href="./style/checkout.css" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <p>
+                NEW DROP 04 — FREE EXPRESS SHIPPING OVER $100 · USE CODE MONO15
+            </p>
+            <nav class="navigation-bar">
+                <article>
+                    <ul class="navigation-list">
+                        <li class="label-lg">
+                            NEW IN
+                        </li>
+                        <li class="label-lg">
+                            SHOP ALL
+                        </li>
+                        <li class="label-lg">
+                            WOMEN
+                        </li>
+                        <li class="label-lg">
+                            MEN
+                        </li>
+                    </ul>
+                </article>
+                <article>
+                    <p class="shop-logo headline-lg">
+                        MONO
+                    </p>
+                </article>
+                <article>
+                    <ul class="navigation-icons">
+                        <li class="pages">
+                            <img src="./assets/search.svg" alt="sample">
+                        </li>
+                        <li class="pages">
+                            <img src="./assets/profile.svg" alt="sample">
+                        </li>
+                        <li class="pages">
+                            <img src="./assets/heart.svg" alt="sample">
+                        </li>
+                        <li class="pages">
+                            <img src="./assets/cart.svg" alt="sample">
+                        </li>
+                    </ul>
+                </article>
+            </nav>
+        </header>
+        <main>
+            <!-- PAGE HEADER -->
+            <section class="container checkout-header">
+                <article>
+                    <p class="label-sm checkout-subtitle">
+                        SECURE ORDER
+                    </p>
+                    <h1 class="display-xl">
+                        CHECKOUT
+                    </h1>
+                </article>
+                <a href="./cart.html" class="label-sm checkout-back">
+                    BACK TO BAG
+                </a>
+            </section>
+            <!-- CHECKOUT CONTENT -->
+            <section class="container checkout-content">
+                <!-- CHECKOUT FORM -->
+                <form class="checkout-form" action="" method="post">
+                    <!-- 1. CONTACT INFORMATION -->
+                    <section class="checkout-section">
+                        <h2 class="headline-md checkout-section__title">
+                            1. CONTACT INFORMATION
+                        </h2>
+                        <div class="checkout-field">
+                            <label for="fullName" class="label-sm">
+                                FULL NAME
+                            </label>
+                            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" autocomplete="name" required>
+                        </div>
+                        <div class="checkout-contact-grid">
+                            <div class="checkout-field">
+                                <label for="phone" class="label-sm">
+                                    MOBILE NUMBER
+                                </label>
+                                <input type="tel" id="phone" name="phone" placeholder="01XXXXXXXXX" pattern="01[0-9]{9}" maxlength="11" autocomplete="tel" required>
+                                <small class="checkout-hint">
+                                    Enter your Egyptian mobile number.
+                                </small>
+                            </div>
+                            <div class="checkout-field">
+                                <label for="email" class="label-sm">
+                                    EMAIL ADDRESS (OPTIONAL)
+                                </label>
+                                <input type="email" id="email" name="email" placeholder="example@email.com" autocomplete="email">
+                            </div>
+                        </div>
+                    </section>
+                    <!-- 2. SHIPPING ADDRESS -->
+                    <section class="checkout-section">
+                        <h2 class="headline-md checkout-section__title">
+                            2. SHIPPING ADDRESS
+                        </h2>
+                        <div class="checkout-field">
+                            <label for="governorate" class="label-sm">
+                                GOVERNORATE
+                            </label>
+                            <select id="governorate" name="governorate" required>
+                                <option value="" selected disabled>
+                                    Select governorate
+                                </option>
+                                <option value="Cairo">Cairo</option>
+                                <option value="Giza">Giza</option>
+                                <option value="Alexandria">Alexandria</option>
+                                <option value="Beheira">Beheira</option>
+                                <option value="Dakahlia">Dakahlia</option>
+                                <option value="Damietta">Damietta</option>
+                                <option value="Gharbia">Gharbia</option>
+                                <option value="Kafr El Sheikh">Kafr El Sheikh</option>
+                                <option value="Monufia">Monufia</option>
+                                <option value="Qalyubia">Qalyubia</option>
+                                <option value="Sharqia">Sharqia</option>
+                                <option value="Port Said">Port Said</option>
+                                <option value="Ismailia">Ismailia</option>
+                                <option value="Suez">Suez</option>
+                                <option value="Fayoum">Fayoum</option>
+                                <option value="Beni Suef">Beni Suef</option>
+                                <option value="Minya">Minya</option>
+                                <option value="Asyut">Asyut</option>
+                                <option value="Sohag">Sohag</option>
+                                <option value="Qena">Qena</option>
+                                <option value="Luxor">Luxor</option>
+                                <option value="Aswan">Aswan</option>
+                                <option value="Red Sea">Red Sea</option>
+                                <option value="New Valley">New Valley</option>
+                                <option value="Matrouh">Matrouh</option>
+                                <option value="North Sinai">North Sinai</option>
+                                <option value="South Sinai">South Sinai</option>
+                            </select>
+                        </div>
+                        <div class="checkout-contact-grid">
+                            <div class="checkout-field">
+                                <label for="city" class="label-sm">
+                                    CITY / AREA
+                                </label>
+                                <input type="text" id="city" name="city" placeholder="Enter city or area" autocomplete="address-level2" required>
+                            </div>
+                            <div class="checkout-field">
+                                <label for="street" class="label-sm">
+                                    STREET NAME
+                                </label>
+                                <input type="text" id="street" name="street" placeholder="Street name" autocomplete="address-line1" required>
+                            </div>
+                        </div>
+                        <div class="checkout-contact-grid checkout-address-grid">
+                            <div class="checkout-field">
+                                <label for="building" class="label-sm">
+                                    BUILDING / HOUSE NUMBER
+                                </label>
+                                <input type="text" id="building" name="building" placeholder="Building number" required>
+                            </div>
+                            <div class="checkout-field">
+                                <label for="floor" class="label-sm">
+                                    FLOOR / APARTMENT
+                                </label>
+                                <input type="text" id="floor" name="floor" placeholder="Floor and apartment">
+                            </div>
+                        </div>
+                        <div class="checkout-field">
+                            <label for="landmark" class="label-sm">
+                                LANDMARK / DELIVERY NOTES
+                            </label>
+                            <input type="text" id="landmark" name="landmark" placeholder="Nearby landmark, building details, etc." >
+                        </div>
+                    </section>
+                    <!-- 3. DELIVERY METHOD -->
+                    <section class="checkout-section">
+                        <h2 class="headline-md checkout-section__title">
+                            3. DELIVERY METHOD
+                        </h2>
+                        <div class="checkout-options">
+                            <label class="checkout-option">
+                                <input type="radio" name="delivery" value="standard" checked>
+                                <span class="checkout-option__content">
+                                    <strong class="label-sm">
+                                        STANDARD DELIVERY
+                                    </strong>
+                                    <small class="body-md">
+                                        3–5 business days
+                                    </small>
+                                </span>
+                                <span class="checkout-option__price mono-md">
+                                    EGP 60
+                                </span>
+                            </label>
+                            <label class="checkout-option">
+                                <input type="radio" name="delivery" value="express">
+                                <span class="checkout-option__content">
+                                    <strong class="label-sm">
+                                        EXPRESS DELIVERY
+                                    </strong>
+                                    <small class="body-md">
+                                        1–2 business days
+                                    </small>
+                                </span>
+                                <span class="checkout-option__price mono-md">
+                                    EGP 100
+                                </span>
+                            </label>
+                        </div>
+                        <p class="checkout-hint">
+                            Delivery availability and fees depend on your governorate and area.
+                        </p>
+                    </section>
+                    <!-- 4. PAYMENT METHOD -->
+                    <section class="checkout-section">
+                        <h2 class="headline-md checkout-section__title">
+                            4. PAYMENT METHOD
+                        </h2>
+                        <div class="checkout-options">
+                            <label class="checkout-option">
+                                <input type="radio" name="payment" value="cod" checked>
+                                <span class="checkout-option__content">
+                                    <strong class="label-sm">
+                                        CASH ON DELIVERY
+                                    </strong>
+                                    <small class="body-md">
+                                        Pay when your order arrives
+                                    </small>
+                                </span>
+                            </label>
+                            <label class="checkout-option">
+                                <input type="radio" name="payment" value="card">
+                                <span class="checkout-option__content">
+                                    <strong class="label-sm">
+                                        CREDIT / DEBIT CARD
+                                    </strong>
+                                    <small class="body-md">
+                                        Secure online payment
+                                    </small>
+                                </span>
+                            </label>
+                            <label class="checkout-option">
+                                <input type="radio" name="payment" value="wallet">
+                                <span class="checkout-option__content">
+                                    <strong class="label-sm">
+                                        MOBILE WALLET
+                                    </strong>
+                                    <small class="body-md">
+                                        Vodafone Cash / Other supported wallets
+                                    </small>
+                                </span>
+                            </label>
+                        </div>
+                        <p class="checkout-hint">
+                            Online payment methods require a configured payment gateway.
+                        </p>
+                    </section>
+                    <!-- PLACE ORDER -->
+                    <button type="submit" class="btn checkout-submit">
+                        PLACE ORDER
+                    </button>
+                </form>
+                <!-- ORDER SUMMARY -->
+                <aside class="checkout-summary">
+                    <h2 class="headline-md checkout-summary__header">
+                        ORDER SUMMARY (2 ITEMS)
+                    </h2>
+                    <!-- PRODUCT 1 -->
+                    <article class="checkout-product">
+                        <a href="" class="checkout-product__image">
+                            <img src="./assets/Heavyweight Hoodie — Olive.png" alt="Heavyweight hoodie olive">
+                        </a>
+                        <div class="checkout-product__details">
+                            <h3 class="checkout-product__name label-sm">
+                                HEAVYWEIGHT HOODIE — OLIVE
+                            </h3>
+                            <p class="checkout-product__variant label-sm">
+                                OLIVE GREEN · SIZE M · QTY 1
+                            </p>
+                        </div>
+                        <p class="checkout-product__price mono-md">
+                            EGP 900.00
+                        </p>
+                    </article>
+                    <!-- PRICE DETAILS -->
+                    <ul class="checkout-summary__list">
+                        <li class="checkout-summary__row">
+                            <span class="body-md">Subtotal</span>
+                            <span class="mono-md">EGP 900.00</span>
+                        </li>
+                        <li class="checkout-summary__row">
+                            <span class="body-md">Promo Discount</span>
+                            <span class="mono-md">- EGP 0.00</span>
+                        </li>
+                        <li class="checkout-summary__row">
+                            <span class="body-md">Shipping Fee</span>
+                            <span class="mono-md">EGP 0.00</span>
+                        </li>
+                    </ul>
+                    <!-- TOTAL -->
+                    <article class="checkout-summary__total">
+                        <p class="body-md">TOTAL</p>
+                        <p class="mono-md checkout-summary__total-price">
+                            EGP 900.00
+                        </p>
+                    </article>
+                    <p class="checkout-summary__note body-md">
+                        Final payment amount includes your selected delivery fee.
+                    </p>
+                </aside>
+            </section>
+        </main>
+        <footer>
+            <section class="container">
+                <h2 class="headline-lg ">
+                    MONO
+                </h2>
+                <p class="body-md">
+                    Modern streetwear essentials designed for daily movement.
+                </p>
+            </section>
+            <section class="container">
+                <h3 class="mono-md">
+                    SHOP
+                </h3>
+                <ul>
+                    <li class="body-md">
+                        New Arrivals
+                    </li>
+                    <li class="body-md">
+                        Women
+                    </li>
+                    <li class="body-md">
+                        Men
+                    </li>
+                </ul>
+            </section>
+            <section class="container">
+                <h3 class="mono-md">
+                    CLIENT CARE
+                </h3>
+                <ul>
+                    <li class="body-md">
+                        Shopping Bag
+                    </li>
+                    <li class="body-md">
+                        Wishlist
+                    </li>
+                    <li class="body-md">
+                        Checkout
+                    </li>
+                </ul>
+            </section>
+            <section class="container">
+                <h3 class="mono-md">
+                    SOCIAL
+                </h3>
+                <ul>
+                    <li class="body-md">
+                        Instagram
+                    </li>
+                    <li class="body-md">
+                        TikTok
+                    </li>
+                </ul>
+            </section>
+        </footer>
+        <script src="./script/script.js"></script>
+    </body>
 </html>
