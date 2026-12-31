@@ -109,11 +109,11 @@ See [`documentation/pages-inventory.md`](documentation/pages-inventory.md) for e
 
 ## Responsive Viewport Specifications
 
-| Viewport | Target Width (Brief) | Actual Width (Exported PNGs) | Light Mode | Dark Mode |
-|---|---|---|---|---|
-| Desktop | `1440px` | `1280px` | 7 screens | 7 screens |
-| Tablet | `768px` | `768px` | 7 screens | NOT AVAILABLE |
-| Mobile | `390px` | `390px` | 7 screens | NOT AVAILABLE |
+| Viewport | Target Width (Brief) | Actual Width (Exported PNGs) | Light Mode |   Dark Mode   |
+|----------|----------------------|------------------------------|------------|---------------|
+|  Desktop |       `1440px`       |             `1280px`         |  7 screens |   7 screens   |
+|  Tablet  |       `768px`        |             `768px`          |  7 screens | NOT AVAILABLE |
+|  Mobile  |        `390px`       |             `390px`          |  7 screens | NOT AVAILABLE |
 
 See [`documentation/responsive-design.md`](documentation/responsive-design.md) for full height and width measurements of all 28 exported screens.
 

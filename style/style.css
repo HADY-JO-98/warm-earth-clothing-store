@@ -1,4 +1,9 @@
 /* LIGHT THEME */
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
 html {
     scroll-behavior: smooth;
 }
@@ -209,7 +214,15 @@ header > nav > article > ul{
     flex-wrap: wrap;
 }
 .navigation-list{
+    display: none;
     width: 18rem;
+}
+.menu-icon{
+    display:none;
+    padding:1rem;
+}
+.valid-width{
+    display:flex;
 }
 .navigation-icons{
     width: 11rem;
