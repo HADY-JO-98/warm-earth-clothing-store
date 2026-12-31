@@ -224,8 +224,17 @@ header > nav > article > ul{
 .valid-width{
     display:flex;
 }
+.disactive-theme{
+    display:none;
+}
+.active-theme{
+    display:list-item;
+}
 .navigation-icons{
     width: 11rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
 }
 footer{
     background-color: var(--primary);
